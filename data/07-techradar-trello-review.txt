@@ -1,0 +1,42 @@
+https://www.techradar.com/reviews/trello
+
+TechRadar Verdict
+Trello is an excellent lightweight project management tool. It is easy on the eye and relatively straightforward to use, but let down by its lack of reporting and time-tracking tools.
+Reasons to buy
+- + Generous free tier
+- + Excellent mobile apps
+- + Loads of integrations
+- + Clean and simple user interface
+Reasons to avoid
+- - No reporting features
+Why you can trust TechRadar We spend hours testing every product or service we review, so you can be sure you're buying the best. Find out more about how we test.
+Project management is a pain point for many companies. Organizing multiple projects, assigning tasks to employees, and keeping track of each task can get hectic. However, with the right software, you can manage tasks easily and juggle multiple projects simultaneously.
+Trello is a popular collaboration software used by small, mid-sized, and large enterprises. It’s a one-stop solution for creating, assigning, and organizing tasks for employees. But why do many companies choose it, and is it necessarily the best choice for your company? What makes Trello stand out from its competitors? I’ve extensively tested and reviewed Trello to answer these questions.
+Trello: Plans and pricing
+Trello has a simple pricing structure. There's a free plan that supports up to 10 collaborators but offers limited features, and three paid plans: Standard, Premium, and Enterprise.
+With the free plan, you can create up to 10 boards per workspace, and file uploads are capped at 10 MB. This plan works for small teams, but it doesn’t unlock the advanced features that’ll help you manage large projects. You need a paid plan to get the best out of Trello.
+The Standard plan costs $6 per user per month. It lets you create unlimited boards, and file uploads can be up to 250 MB. With this plan, you can create custom fields, collapsible lists, list colors, and advanced checklists for employees to fill.
+The Premium plan costs $12.50 per user per month. It includes everything in the Standard plan, plus custom board views, workspace templates, data export, enhanced security features, and an artificial intelligence (AI) assistant for identifying and organizing tasks.
+If you pay for 12 months in one go for the Standard and Premium plans, the price gets discounted to $5 and $10 per user per month, respectively. You can use the 14-day free trial to test the features before paying.
+Sign up for breaking news, reviews, opinion, top tech deals, and more.
+The Enterprise plan is billed annually, with no monthly payment option. Pricing starts from $210 per user per year, with a minimum of 50 users. Companies with more than 50 users get discounted pricing. To get this plan, you’ll need to contact Trello’s sales team and negotiate a deal.
+Trello: Features
+Trello provides many features that help companies manage projects for both remote and in-house teams. The first is the Inbox, where every user’s messages, emails, and notes are saved. When an employee is assigned a task, it will be added to their inbox, and they’ll receive a notification. They can always check this Inbox for their assigned tasks and deadlines.
+You can integrate Trello with communication apps like Slack and Microsoft Teams, and email apps like Gmail. When someone assigns employees tasks or sends workplace messages in these apps, they’ll receive a notification right on Trello. This way, users don’t need to constantly juggle through many apps to monitor their tasks.
+The next core feature is the Planner, which employees use to manage their assigned tasks. This Planner provides a calendar view of each task and its deadline. From the calendar, a user can click any date and see which tasks they have to complete by that date. They can also monitor tasks assigned to colleagues. From the Planner, everyone can view each other’s tasks and ensure they’re on the same page. When tasks are completed, a user can simply mark them as Done on the Planner.
+When testing Trello, I liked the numerous Power-Ups (third-party integrations) that provided many valuable extra features. For example, you can add a time-tracking Power-Up to let employees log time for their work; a cloud storage Power-Up to import files directly into Trello; and a code snippet app to let your developers add code to their Trello dashboards. Trello itself doesn’t provide all the features required to manage projects efficiently, but when you consider the Power-Ups, it might as well.
+Trello is feature-rich and offers a one-stop solution for seamless project management. However, in my opinion, its features are best suited to small to mid-sized businesses with 2 to 500 employees. Above this figure, managing projects with Trello becomes more difficult.
+Trello: Interface
+Visual simplicity was a major highlight when testing Trello. The app features an intuitive interface where each task is a separate card that you can easily drag from one list to another. For instance, you can drag cards from "To Do" to "In Progress" and "Done" lists when needed. You can easily create new boards and lists and drag tasks into them.
+The drag-and-drop system is paired with a simple interface where you can quickly access features. The board can get cluttered when managing multi-faceted large projects, but you can still organize things efficiently using labels, filters, and colors.
+Trello: Support
+When I encountered challenges with Trello, my first stop was its official support page. This page includes comprehensive guides on all Trello features, so I easily resolved mundane issues by checking the appropriate guide. I also checked the Trello section on Atlassian’s support forum (Atlassian owns Trello), but this section wasn’t very active.
+For direct support, I contacted Trello’s team by submitting a ticket and received an email response. However, with no telephone or live chat support, Trello falls short of its competitors in this area.
+Trello: Competition
+Asana is the main Trello competitor I’d like to highlight. They offer similar functionalities for companies to organize and manage projects. However, after testing both, I’ll say that Asana offers more sophisticated features and is best suited for large teams of 500+ people, while Trello is best suited for smaller teams. Asana offers more insights, collaboration features, and analytics, while Trello beats it in simplicity and cost.
+Trello: Final verdict
+I recommend Trello as a project management tool for small to mid-sized enterprises. Trello’s simplicity, affordability, and features make it perfect for this cohort.
+In contrast, Trello becomes overly complex when used by large companies managing multiple, large-scale projects simultaneously. It could work, but it would be difficult to manage in this circumstance.
+Stefan has always been a lover of tech. He graduated with an MSc in geological engineering but soon discovered he had a knack for writing instead. So he decided to combine his newfound and life-long passions to become a technology writer. As a freelance content writer, Stefan can break down complex technological topics, making them easily digestible for the lay audience.
+You must confirm your public display name before commenting
+Please logout and then login again, you will then be prompted to enter your display name.
