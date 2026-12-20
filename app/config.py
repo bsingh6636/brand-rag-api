@@ -13,6 +13,11 @@ class Settings(BaseSettings):
     llm_effort: str = "low"  # low | medium | high | xhigh | max
     llm_timeout_seconds: float = 30.0
 
+    # Pinecone (decision 01). The index embeds text itself, so no embedding key is needed.
+    # Only app/vector_store.py uses these.
+    pinecone_api_key: str
+    pinecone_index_name: str = "brand-rag"
+
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
 

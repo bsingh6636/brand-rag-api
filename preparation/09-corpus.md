@@ -34,6 +34,17 @@ The topic was suggested by Codex, and I agreed. Real-world pages, downloaded by 
 - *Added by AI:* about 28,700 words in total, enough for a few hundred chunks.
 - *Added by AI:* the text was not cleaned ("Do not polish this", says the brief). Before ingesting, it was checked for instruction-like text ("ignore previous…"): none found. `llm.py` also tells Claude to treat documents as data.
 
+## Sending the corpus to /ingest (decided 2026-12-20)
+
+`scripts/make_ingest_body.py` turns `data/*.txt` into `data/acme_ingest.json`: one `{"text", "source": <line-1 URL>, "brand"}` per file. Then:
+
+```bash
+curl -X POST localhost:8000/tenants/acme/ingest -H "Content-Type: application/json" -d @data/acme_ingest.json
+```
+
+- Brand per file: pricing, reviews and alternatives get their one brand; head-to-head comparisons (03–06, 09, 10) get `"Asana, Trello"`.
+- *Added by AI:* text rather than URLs, so the video demo doesn't depend on 12 websites answering that day. The URL path is shown with one URL plus a bad URL.
+
 ## Quiz (for revision)
 
 1. Why is the source URL on line 1 of each file, and where does it end up?

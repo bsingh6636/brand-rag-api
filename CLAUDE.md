@@ -36,6 +36,12 @@ This is a graded assignment. The user must be able to **explain and defend every
 5. Keep the code simple enough for the user to explain every line in an interview. No clever abstractions.
 6. Commit only when the user asks.
 
+## Rule 3: build it like a real company project, sized for this project
+
+1. Follow normal industry practice for a production backend: validate input, return clear errors, keep secrets out of logs and responses, read config from env, no blocking calls in async code, make writes idempotent, and don't let user input reach internal systems (e.g. SSRF).
+2. Size it for this project, **not for 1 million users**. No queues, caches, sharding, rate limiters or extra services unless the user asks.
+3. When a scale or hardening question comes up, say briefly what industry does and why, give one recommendation, and **confirm with the user** before building it. Mention the bigger-scale version as "with more time" (good material for the video's reflection).
+
 ## Spec requirements (from the brief, not optional)
 
 1. **Tenant isolation:** one tenant never sees another tenant's chunks (spec Example 3). The isolation must happen **inside the vector query**, not by filtering results afterwards.
@@ -57,13 +63,17 @@ The source of truth is `preparation/README.md`. Short version:
 - **In use but not yet explained by the user:** FastAPI (it's installed), LangChain + LangGraph + Pinecone (installed; the brief requires them). The Gemini packages (`google-genai`, `langchain-google-genai`) are now unused. Whether to remove them is the user's call.
 - **LLM module (decision 08):** only `app/llm.py` imports `anthropic`. Everything else calls its functions (`generate_answer`, later `grade`). Config names are neutral: `LLM_API_KEY`, `LLM_BASE_URL` (MWAPI today; unset means Anthropic directly), `LLM_MODEL`.
 - **LLM (decision 03):** Claude through MWAPI, model **`claude-sonnet-5-5`** for now (maybe Opus 5.5 later), set by `LLM_MODEL` in `.env`. `app/config.py` and `app/llm.py` were written by the AI on request; their SDK and settings are still proposals. The user's written reason is pending.
-- **Proposed, not decided:** the tenant isolation method, the vector ID scheme, the config approach, the folder layout.
+- **Tenant isolation (decision 04):** one Pinecone namespace per tenant, plus `tenant_id` metadata on every chunk.
+- **Fixed by the spec (read 2026-12-20, private copy in `_private/requirements.md`):** routes are `POST /tenants/{tenant_id}/ingest` and `POST /tenants/{tenant_id}/ask`; vector ID `{doc_id}-{chunk_index}` with `doc_id` = SHA-256 of the URL or text; chunk metadata `tenant_id, doc_id, chunk_index, source, brand`; `async` for LLM calls and URL fetching; Pydantic models for every request and response.
+- **Ingestion (decisions 05, 06, 11; built 2026-12-20):** chunks of 400 tokens / 50 overlap (tiktoken `cl100k_base`); all I/O async (`AsyncAnthropic`, `httpx.AsyncClient`, Pinecone via `asyncio.to_thread`); corpus sent as text from `data/acme_ingest.json` (built by `scripts/make_ingest_body.py`).
+- **Proposed, not decided:** the 400 status for an unreachable URL, `app/schemas.py` for all Pydantic models.
+- **Health (decision 10):** `/health` follows spec B.2: always 200, shows `vector_db` and `llm` status using free calls only.
 
 Facts worth knowing before a model decision: `gemini-2.5-flash` returned 404 for new users, and `gemini-3.8-flash` / `gemini-4-hydrogen` often returned 503 (tested in another project on 2026-11-18). Whatever models are chosen, their names go in `.env`, not in code.
 
 ## Out of scope (don't build unless the user decides to)
 
-Auth/users, a UI, streaming, chat history, PDFs/OCR, a re-ranker, more than one index.
+Auth/users, a UI, streaming, chat history, PDFs/OCR and file uploads (the spec's documents are only `url` or `text`; decision 12), a re-ranker, more than one index.
 
 ## Session workflow
 
